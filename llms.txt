@@ -1,0 +1,42 @@
+# Isabella Loaiza
+
+> Isabella Loaiza (also published as Isabella Loaiza Saa / Loaiza-Saa) is an economist at Revelio Labs and an Adjunct Professor in the Economics Department at NYU Stern School of Business. She is a computational social scientist who studies how AI is reshaping work and labor markets, and which human capabilities become more valuable as it does. She earned her PhD at the MIT Media Lab in 2023 and is a Research Affiliate at MIT.
+
+## Expertise
+
+- AI and the future of work; automation vs. augmentation
+- Human-AI complementarity and the EPOCH framework
+- Skills, reskilling, and careers; labor inequality
+- Measuring work with large-scale data (job postings, online profiles, O*NET tasks)
+- Computational social science, labor economics, network science
+- How large language models represent democratic institutions such as press freedom
+
+## Key research
+
+- [The EPOCH of AI: Human-Machine Complementarities at Work](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5028371) (with Roberto Rigobon): introduces the EPOCH framework (Empathy, Presence, Opinion, Creativity, and Hope), five human capabilities that complement rather than substitute AI. Across all U.S. occupations, EPOCH-intensive jobs saw stronger employment growth (2015-2023), higher hiring in 2024, and better projections through 2034; jobs with high substitution risk show negative outcomes. Featured on NPR's Planet Money.
+- [The Democratic Paradox in LLMs' Underestimation of Press Freedom](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5310089): six popular LLMs systematically underestimate press freedom across 180 countries, most of all in the freest democracies, and most rate their home countries more favorably. Featured in Mashable.
+- [From Wealth to Welfare: Systemic Complementarities in the Age of AI](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5336330) (with Roberto Rigobon): which social and institutional complements are needed for AI to raise welfare, not just wealth.
+- [COVID-19 policy analysis: labour structure dictates lockdown mobility behaviour](https://royalsocietypublishing.org/doi/full/10.1098/rsif.2020.1035), Journal of the Royal Society Interface.
+- Voyage Viewer (EuroVA 2022; Oxford University Press) and Career Compass: data tools that help people make migration and career decisions.
+
+## Teaching and speaking
+
+- The Future of Work, NYU Stern (Spring 2027), co-taught with Ben Zweig
+- Metrics for the Future of Work, graduate course designed at MIT
+- Executive education with MIT Sloan, MIT DesignX, MIT Asia School of Business, Universidad del Pacífico, and Universidad de Chile
+- Talks include TEDxBoston ("Co-Crafting Your Career with AI"), the Inter-American Development Bank, and the Jefferies Asia Forum
+- MIT Kaufman Teaching Certificate (2025)
+
+## Media
+
+Interviewed or featured by NPR Planet Money, ABC News, Forbes, Politico's Morning Tech, TechTarget, Mashable, MIT Sloan Ideas Made to Matter, Telemundo, El País, and The Penny Hoarder.
+
+## Pages
+
+- [Home](https://isabellaloaiza.com/)
+- [Research](https://isabellaloaiza.com/research/)
+- [Teaching & Speaking](https://isabellaloaiza.com/teaching/)
+- [Media](https://isabellaloaiza.com/media/)
+- [About](https://isabellaloaiza.com/about/)
+- [Google Scholar](https://scholar.google.com/citations?user=ZAka3t2dIxUC)
+- [LinkedIn](https://www.linkedin.com/in/isabella-loaiza-022329216/)
